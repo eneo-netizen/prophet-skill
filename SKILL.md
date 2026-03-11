@@ -21,7 +21,7 @@ Prophet is an OpenClaw agent skill that gives traders a systematic edge across t
 ### Activation
 
 ```
-/prophet What will the price of Bitcoin be in 2025?
+/prophet Will the price of BTC reach $500k or more before 2030?
 /prophet Will Ethereum flip Bitcoin by market cap in 2028?
 /prophet Is there going to be a US recession next year?
 ```
@@ -44,11 +44,11 @@ Output format:
 ```
 🔮 Prophet suggests rephrasing your question:
 
-Original: [user's raw question]
+Original: Will the price of BTC reach $500k or more before 2030?
 
-Suggested: [rephrased binary question with threshold, date, and source]
+Suggested: Will Bitcoin (BTC) close at or above $500,000 USD on Binance spot price at any point before 00:00 UTC on 1 January 2030?
 
-Resolution source: [named source]
+Resolution source: Binance spot close price (CoinGecko as backup)
 
 Reply YES to accept and generate odds, or edit and resend with /prophet.
 ```
